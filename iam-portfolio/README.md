@@ -1,4 +1,4 @@
-# Danny's IAM & Identity Operations Portfolio
+# IAM & Identity Operations Portfolio
 
 **Microsoft Entra ID · Active Directory Domain Services · Joiner–Mover–Leaver · Groups · RBAC · PowerShell · Python**
 
