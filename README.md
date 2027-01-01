@@ -12,8 +12,6 @@ I am working towards an entry-level role such as **Junior IAM Analyst, Identity 
 
 Before focusing on cybersecurity, I served in the British Army and spent one year working as an **Army Clerk**. I used the Joint Personnel Administration (JPA) system to create and amend personnel records and supported recruitment and onboarding, leave and absence, promotions and transfers. This was personnel administration rather than a dedicated IAM role, but it gave me experience relevant to identity operations: accurate record keeping, controlled changes, confidentiality and following established procedures.
 
-I currently also bring customer-facing experience from Sainsbury's, which has strengthened my communication, organisation and service-focused approach.
-
 ## Current Technical Focus
 
 | Area | Current learning and practical development |
