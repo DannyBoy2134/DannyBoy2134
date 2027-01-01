@@ -14,8 +14,6 @@ I build hands-on projects involving malware analysis, SIEM alert handling, packe
 - Threat Intelligence
 - SIEM Alert Triage
 
----
-
 ## 🛠 Tools & Technologies
 - Wireshark
 - Splunk / SIEM tools
@@ -24,38 +22,24 @@ I build hands-on projects involving malware analysis, SIEM alert handling, packe
 - TCP/IP, DNS, HTTP, TLS
 - Git & GitHub
 
----
-
 ## 📂 Featured Projects
-- **Redline Stealer Incident Response**
-  Simulated SOC case analysing C2 traffic and malware remediation.
-
-- **Wireshark Traffic Analysis**
-  Deep dive into packet captures to identify insecure and suspicious network activity.
-
-- **Phishing Investigation**
-  Analysis of malicious emails, headers, and payloads.
-
-(Each project includes a full incident report, screenshots, and evidence.)
-
----
+- **Redline Stealer Incident Response** — simulated SOC case analysing C2 traffic and malware remediation.
+- **Wireshark Traffic Analysis** — packet analysis to identify insecure and suspicious network activity.
+- **Phishing Investigation** — analysis of malicious emails, headers, and payloads.
 
 ## 🎓 Learning & Certifications
 - BSc Cybersecurity (in progress)
 - CompTIA Security+ (studying)
 - TryHackMe learning paths
 
----
-
 ## 🎯 Career Goal
-To work as a SOC Analyst or Blue Team specialist, protecting organisations from cyber threats through detection, analysis, and response.
+To work in cybersecurity, with a growing specialism in identity and access management.
 
----
+## 🔑 Identity & Access Management Portfolio
 
-## 🌍 Portfolio (coming soon)
-I am building a public cybersecurity portfolio using GitHub Pages and Netlify to showcase my projects and investigations.
+I am also developing a practical IAM portfolio covering Microsoft Entra ID identity lifecycle (JML), group administration, RBAC, Windows Server Active Directory and Python-based access-decision exercises. It includes lab walkthroughs, read-only verification scripts, evidence-capture guidance and an implementation-status tracker. Native screenshots are being added from my own lab as they become available.
 
----
+**[View my IAM & Identity Operations Portfolio](iam-portfolio/README.md)**
 
 ## 📫 Contact
 You can reach me through GitHub or LinkedIn.
