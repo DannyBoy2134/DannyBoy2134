@@ -31,7 +31,7 @@ Before focusing on cybersecurity, I served in the British Army and spent one yea
 - Studying towards the **Microsoft SC-300: Identity and Access Administrator** certification.
 - Working with an **Entra ID Premium P1** lab licence to develop practical identity administration knowledge.
 - Built a Python learning exercise using employee records, department and account-status rules to identify access eligibility, accounts requiring disablement and cases needing manual review.
-- Set up the local Python Microsoft Graph environment and confirmed MSAL 1.40.0 and Requests 2.34.2 load successfully. I am continuing to develop and verify practical Graph operations.
+- Set up the local Python Microsoft Graph environment. I am continuing to develop practical Graph operations.
 - Developing a Windows Server 2022 virtual lab in VMware to build on-premises Active Directory knowledge.
 
 ## Featured IAM Portfolio
