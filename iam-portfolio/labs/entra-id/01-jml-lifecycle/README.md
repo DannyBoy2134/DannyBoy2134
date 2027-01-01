@@ -5,7 +5,7 @@ Demonstrate how identity access should change when an employee joins, changes ro
 
 ## Environment
 - Platform: Microsoft Entra ID.
-- Licence available in the author's lab: Entra ID Premium P1.
+- Licence Used: Entra ID Premium P1.
 - Accounts: fictional lab identities only.
 - Evidence sources: user properties, group memberships, audit logs and sign-in logs where available.
 
