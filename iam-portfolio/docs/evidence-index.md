@@ -1,6 +1,6 @@
 # Evidence index
 
-No native screenshots are included at this stage. Capture the following views from your own lab, redact them, and save them with the filenames below.
+No native screenshots are included at this stage.
 
 ## Microsoft Entra ID
 
