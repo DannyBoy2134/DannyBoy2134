@@ -7,7 +7,7 @@ Demonstrate how identity access should change when an employee joins, changes ro
 - Platform: Microsoft Entra ID.
 - Licence Used: Entra ID Premium P1.
 - Accounts: fictional lab identities only.
-- Evidence sources: user properties, group memberships, audit logs and sign-in logs where available.
+- Evidence sources: user properties, group memberships, audit logs and sign-in logs.
 
 ## Joiner
 1. Confirm an approved request with name/UPN, department, job title, manager and start date.
