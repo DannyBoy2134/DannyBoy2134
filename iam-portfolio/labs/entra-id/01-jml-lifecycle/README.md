@@ -51,7 +51,3 @@ Demonstrate how identity access should change when an employee joins, changes ro
 | Joiner | Account, attributes, approved groups, audit entries | First sign-in, MFA or application access |
 | Mover | Old entitlements removed and new entitlements added | The application enforces the intended access |
 | Leaver | Account disabled, memberships removed, sessions revoked where available | Immediate expiry of every issued token or downstream account deletion |
-
-## Completion notes
-
-Before describing a specific workflow as implemented, record the fictional test account alias, exact group names, actions personally performed, verification method and evidence filenames. Do not fill in example values as if they were actual tenant data.
