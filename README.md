@@ -49,8 +49,6 @@ It covers:
 - **Python IAM exercise** — fictional employee data and rule-based access decisions.
 - **PowerShell / Microsoft Graph** — read-only reporting examples and safe verification approaches.
 
-The portfolio distinguishes work I have practised from work that is still in progress or awaiting native screenshots from my own lab. I do not present sample scripts or study modules as proof of a live tenant configuration.
-
 ## Other Cybersecurity Interests
 
 Alongside IAM, I continue to develop broader defensive security knowledge through areas such as:
