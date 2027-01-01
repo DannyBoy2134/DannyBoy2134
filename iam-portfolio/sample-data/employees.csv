@@ -1,0 +1,7 @@
+employee_id,name,department,status
+LAB-1001,Alex Morgan,IT,Active
+LAB-1002,Sam Taylor,HR,Active
+LAB-1003,Jordan Lee,Finance,Active
+LAB-1004,Casey Patel,Finance,Terminated
+LAB-1005,Riley Smith,Operations,Active
+LAB-1006,Jamie Brooks,IT,Pending
