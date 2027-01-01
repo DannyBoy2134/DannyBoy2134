@@ -101,4 +101,4 @@ The sample data is fictional. The code reads a CSV and writes a decision report;
 
 See [implementation status](docs/implementation-status.md), [evidence index](docs/evidence-index.md) and [capture guide](docs/evidence-capture-guide.md).
 
-*Maintained by [@DannyBoy2134](https://github.com/DannyBoy2134)*
+*Maintained by [DannyBoy2134](https://github.com/DannyBoy2134)*
