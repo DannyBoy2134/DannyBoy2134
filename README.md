@@ -1,4 +1,4 @@
-# Danny Richards
+# Daniel Richards
 
 Cybersecurity student focused on SOC operations, incident response, and threat detection.
 
