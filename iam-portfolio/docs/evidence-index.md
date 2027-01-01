@@ -25,7 +25,3 @@ No native screenshots are included at this stage.
 | `evidence/active-directory/04-ad-security-groups.png` | Security groups | Group scope, category and intended purpose |
 | `evidence/active-directory/05-ad-group-membership.png` | Group membership | Fictional user membership in the relevant group |
 | `evidence/active-directory/06-ad-powershell-verification.png` | PowerShell output | Read-only Get-ADUser/Get-ADGroup/member query |
-
-## Publication rule
-
-Do not create mock screenshots, synthetic success banners or fabricated directory data. A diagram is an illustration; a script is supporting tooling; neither proves that a portal or server action happened.
