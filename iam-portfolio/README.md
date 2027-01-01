@@ -6,30 +6,6 @@ A practical portfolio documenting my development in **Identity and Access Manage
 
 > **Evidence status:** This repository separates practical areas I have worked on, learning exercises and work still in progress. Native screenshots from my own Entra ID tenant and Windows Server VM have not yet been added. The evidence index explains exactly which screenshots should be captured. No generated mock-ups are presented as proof.
 
-## About Me
-
-I am a **Cyber Security undergraduate at The Open University** and **CompTIA Security+ certified**, focused on building a career in junior IAM, Identity Operations and Access Management.
-
-My current technical development centres on Microsoft Entra ID, identity lifecycle management, groups, RBAC and on-premises Active Directory. I have an **Entra ID Premium P1** licence available for my lab work and am studying towards the **Microsoft SC-300: Identity and Access Administrator** certification.
-
-I have completed Microsoft Learn modules covering initial Entra ID configuration, identity creation and management, external identities, hybrid identity and multifactor authentication. I am building on this study through practical exercises, including user and group administration, JML processes, role-based access concepts and least-privilege thinking.
-
-I am also developing a **Windows Server 2022 virtual lab in VMware** to strengthen my understanding of Active Directory Domain Services, organisational units, users, security groups and directory administration. Alongside this, I have built a beginner Python IAM exercise that evaluates fictional employee records using department and account-status rules. My local Microsoft Graph environment has successfully loaded MSAL 1.40.0 and Requests 2.34.2; I am continuing to develop and verify practical Graph operations.
-
-Before moving into cybersecurity, I served in the British Army and spent one year as an **Army Clerk**. I used the Joint Personnel Administration (JPA) system to create and amend personnel records and supported recruitment and onboarding, leave and absence administration, promotions and transfers. Although this was not a dedicated IAM role, it gave me transferable experience in accurate record keeping, controlled personnel changes, confidentiality and procedure-driven administration.
-
-My current customer-facing work at Sainsbury's has also strengthened my communication, organisation and service-focused approach.
-
-## Current Learning & Achievements
-
-- **CompTIA Security+ — Certified.**
-- Completed Microsoft Learn modules for Entra ID initial configuration, identity management, external identities, hybrid identity and MFA.
-- Preparing for **SC-300: Identity and Access Administrator**.
-- Developing practical skills in an Entra ID Premium P1 lab, with a focus on JML, groups, RBAC and least privilege.
-- Built a Python access-decision exercise using fictional employee records, conditional logic and a reusable function.
-- Established a local Python environment with Microsoft Graph dependencies (MSAL 1.40.0 and Requests 2.34.2); live Graph provisioning is not claimed.
-- Developing a Windows Server 2022 VMware lab for Active Directory administration.
-
 ## Portfolio at a Glance
 
 | Area | Environment | Current status | Evidence |
@@ -40,8 +16,6 @@ My current customer-facing work at Sainsbury's has also strengthened my communic
 | Active Directory | Windows Server 2022 / VMware | Home lab in development | Actual server, OU, user and group captures to add |
 | IAM access decision exercise | Python | Implemented as a learning project | Code and 8 unit tests included |
 | Microsoft Graph | Python / MSAL | Local dependencies load successfully | No live Graph provisioning or query is claimed here |
-
-A licence or completed learning module is not proof that a particular control was configured. This portfolio distinguishes practical work, learning exercises, reproducible code and evidence that is still outstanding.
 
 ## Featured Labs
 
