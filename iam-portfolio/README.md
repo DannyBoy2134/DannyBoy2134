@@ -2,7 +2,7 @@
 
 **Microsoft Entra ID · Active Directory Domain Services · Joiner–Mover–Leaver · Groups · RBAC · PowerShell · Python**
 
-A practical portfolio documenting my development in **Identity and Access Management (IAM)**. It brings together my Microsoft Entra ID Premium P1 learning environment, Windows Server 2022 VMware lab, Python IAM exercises and identity-administration documentation.
+A practical portfolio documenting my development in **Identity and Access Management (IAM)**. It brings together my Microsoft Entra ID learning environment, Windows Server 2022 VMware lab, Python IAM exercises and identity-administration documentation.
 
 > **Evidence status:** This repository separates practical areas I have worked on, learning exercises and work still in progress. Native screenshots from my own Entra ID tenant and Windows Server VM have not yet been added. The evidence index explains exactly which screenshots should be captured. No generated mock-ups are presented as proof.
 
