@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local identity configuration and exports
+.env
+.env.*
+!.env.example
+*.secret
+*.pfx
+*.p12
+*.key
+*.pem
+*tenant-config*.json
+*token*.json
+exports/
+output/
+private-evidence/
+raw-captures/
+
+# Windows / editor
+Thumbs.db
+.DS_Store
+.vscode/
+*.log
