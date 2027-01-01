@@ -1,7 +1,5 @@
 # Microsoft Entra ID — Role-Based Access Control (RBAC)
 
-**Status: RBAC is a practical area reported by the author; actual role, assignee and scope details must be added from the lab before a specific assignment is claimed.**
-
 ## Objective
 Demonstrate that administrative permissions should be assigned according to job responsibility, with the smallest privilege and scope required.
 
