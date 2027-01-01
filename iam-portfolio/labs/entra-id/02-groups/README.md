@@ -1,7 +1,5 @@
 # Microsoft Entra ID — Groups and membership management
 
-**Status: Group administration is a practical learning area reported by the author; exact group names and screenshot evidence are still to be added.**
-
 ## Objective
 Use groups to simplify access administration by assigning access to a defined set of users rather than maintaining permissions individually.
 
