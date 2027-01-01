@@ -49,7 +49,7 @@ Demonstrate how identity access should change when an employee joins, changes ro
 | Lifecycle event | Verify | Does not automatically prove |
 |---|---|---|
 | Joiner | Account, attributes, approved groups, audit entries | First sign-in, MFA or application access |
-| Mover | Old entitlements removed and new entitlements present | The application enforces the intended access |
+| Mover | Old entitlements removed and new entitlements added | The application enforces the intended access |
 | Leaver | Account disabled, memberships removed, sessions revoked where available | Immediate expiry of every issued token or downstream account deletion |
 
 ## Completion notes
