@@ -1,7 +1,5 @@
 # Microsoft Entra ID — Joiner, Mover and Leaver (JML)
 
-**Status: Practical area reported by the author; native screenshot evidence and exact tenant-specific details remain to be added.**
-
 ## Objective
 Demonstrate how identity access should change when an employee joins, changes role/department or leaves. Access should reflect an approved business need and be removed when no longer required.
 
